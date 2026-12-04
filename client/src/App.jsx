@@ -138,6 +138,11 @@ function Home() {
           Welcome to my portfolio. I’m AJ Morgan, a student developer interested
           in web development, programming, and creative technology.
         </p>
+        <p>
+          I continue to develop my skills through practical projects,
+          exploring new technologies, and building applications that
+          provide useful solutions.
+        </p>
 
         <div className="button-row">
           <Link className="button primary" to="/about">
